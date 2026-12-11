@@ -1,0 +1,295 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore premium electric vehicles at EV Motors. Discover our vehicle range and flexible payment illustrations.">
+    <title>EV MOTORS | Electric Mobility</title>
+
+    <link rel="stylesheet" href="Elon.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header class="navbar">
+
+        <a href="#" class="logo">EV<span>MOTORS</span></a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+            ☰
+        </button>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="#home">Home</a>
+            <a href="#vehicles">Vehicles</a>
+            <a href="#finance">Financing</a>
+            <a href="#about">About Us</a>
+        </nav>
+
+        <a href="#contact" class="nav-button">Contact Us</a>
+
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <p class="eyebrow">THE FUTURE OF ELECTRIC MOBILITY</p>
+
+            <h1>
+                Experience<br>
+                <span>Electric Freedom.</span>
+            </h1>
+
+            <p>
+                Discover an exceptional collection of electric vehicles
+                designed for comfort, performance and the future.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#vehicles" class="btn btn-light">Explore Vehicles</a>
+                <a href="#about" class="btn btn-outline">Discover More</a>
+            </div>
+
+        </div>
+
+        <div class="hero-bottom">
+            <span>Innovation meets exceptional driving.</span>
+            <span>EV MOTORS COLLECTION</span>
+        </div>
+
+    </section>
+
+
+    <!-- INTRODUCTION -->
+    <section class="introduction" id="about">
+
+        <p class="eyebrow">WELCOME TO EV MOTORS</p>
+
+        <h2>
+            Designed for tomorrow.<br>
+            Engineered for today.
+        </h2>
+
+        <p>
+            Explore our curated collection of modern electric vehicles.
+            Experience contemporary automotive design, advanced electric
+            technology and flexible purchasing illustrations.
+        </p>
+
+    </section>
+
+
+    <!-- VEHICLE CATALOGUE -->
+    <section class="vehicles-section" id="vehicles">
+
+        <div class="section-heading">
+
+            <div>
+                <p class="eyebrow">OUR VEHICLE COLLECTION</p>
+                <h2>Find Your Perfect Drive.</h2>
+            </div>
+
+            <p class="vehicle-count">
+                <span id="vehicleCount">30</span> Vehicles
+            </p>
+
+        </div>
+
+
+        <!-- SEARCH AND FILTER -->
+        <div class="catalogue-controls">
+
+            <input
+                type="search"
+                id="searchInput"
+                placeholder="Search vehicle models..."
+                aria-label="Search vehicles"
+            >
+
+            <select id="categoryFilter" aria-label="Filter vehicles">
+                <option value="all">All Vehicles</option>
+                <option value="Sedan">Electric Sedans</option>
+                <option value="SUV">Electric SUVs</option>
+                <option value="Luxury">Luxury Vehicles</option>
+                <option value="Pickup">Electric Pickups</option>
+                <option value="Sports">Sports Cars</option>
+            </select>
+
+        </div>
+
+
+        <!-- JAVASCRIPT WILL GENERATE 30 VEHICLE CARDS HERE -->
+        <div class="vehicle-grid" id="vehicleGrid">
+
+            <p class="loading">Loading our vehicle collection...</p>
+
+        </div>
+
+        <p class="catalogue-note">
+            Vehicle names, specifications, availability and prices are
+            demonstration content. Confirm all details with our customer
+            service before making a purchase.
+        </p>
+
+    </section>
+
+
+    <!-- FINANCING INFORMATION -->
+    <section class="finance-section" id="finance">
+
+        <div class="finance-content">
+
+            <p class="eyebrow">FLEXIBLE PAYMENT ILLUSTRATION</p>
+
+            <h2>
+                Your dream vehicle.<br>
+                A payment plan to explore.
+            </h2>
+
+            <p>
+                Explore an illustrative payment arrangement with an
+                initial 20% instalment and the remaining 80% spread
+                across 48 monthly payments.
+            </p>
+
+            <div class="finance-highlights">
+
+                <div>
+                    <h3>20%</h3>
+                    <p>Initial instalment</p>
+                </div>
+
+                <div>
+                    <h3>48</h3>
+                    <p>Monthly instalments</p>
+                </div>
+
+                <div>
+                    <h3>0%</h3>
+                    <p>Illustrative interest</p>
+                </div>
+
+            </div>
+
+            <a href="#vehicles" class="btn btn-dark">
+                Explore Payment Options
+            </a>
+
+            <p class="finance-disclaimer">
+                All Actual financing terms, interest,
+                taxes, fees and eligibility have been established.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- CUSTOMER SERVICE -->
+    <section class="contact-section" id="contact">
+
+        <p class="eyebrow">WE ARE HERE TO HELP</p>
+
+        <h2>
+            Let's find the right<br>
+            vehicle for you.
+        </h2>
+
+        <p>
+            Interested in a particular vehicle? Speak with our
+            customer service team for further enquiries about
+            your preferred model, pricing and purchasing arrangements.
+        </p>
+
+        <a
+            href="mailto:brittanysantrice@gmail.com?subject=EV%20Motors%20Vehicle%20Enquiry"
+            class="contact-button"
+        >
+            Speak With Customer Service
+        </a>
+
+        <p class="email-address">
+            Email:
+            <a href="brittanysantrice@gmail.com">
+                brittanysantrice@gmail.com
+            </a>
+        </p>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <a href="#" class="logo footer-logo">EV<span>MOTORS</span></a>
+
+        <div class="footer-links">
+            <a href="#home">Home</a>
+            <a href="#vehicles">Vehicles</a>
+            <a href="#finance">Financing</a>
+            <a href="#contact">Customer Service</a>
+        </div>
+
+        <p>
+            © <span id="currentYear"></span> EV MOTORS.
+            Independent electric vehicle demonstration project.
+        </p>
+
+    </footer>
+
+
+    <!-- VEHICLE DETAILS MODAL -->
+    <div class="modal-overlay" id="vehicleModal" aria-hidden="true">
+
+        <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+
+            <button class="modal-close" id="modalClose" aria-label="Close">&times;</button>
+
+            <img src="" alt="Selected vehicle" id="modalImage">
+
+            <p class="eyebrow" id="modalCategory"></p>
+
+            <h2 id="modalTitle"></h2>
+
+            <p id="modalDescription"></p>
+
+            <div class="modal-specifications" id="modalSpecs"></div>
+
+            <div class="modal-payment">
+
+                <h3>Payment Breakdown</h3>
+
+                <p>Total vehicle price: <strong id="modalTotal"></strong></p>
+
+                <p>First instalment: <strong id="modalDeposit"></strong></p>
+
+                <p>Remaining balance: <strong id="modalBalance"></strong></p>
+
+                <p>Monthly instalment: <strong id="modalMonthly"></strong></p>
+
+                <p>Payment duration: <strong>48 months</strong></p>
+
+            </div>
+
+            <a href="mailto:brittanysantrice@gmail.com" id="modalEnquiry" class="btn btn-dark modal-enquiry">
+                Enquire About This Model
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <script src="Elon.js"></script>
+
+</body>
+</html>
